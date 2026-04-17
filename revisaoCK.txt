@@ -3,3 +3,4 @@ Revisão da aula de IA 16/04
 	-Debug = depurar minuto 42.
 		* Olha linha por linha e verifica se tem erro  (Verificação)
 		* Faz a parte do "print" dentro do node-RED
+8AFYmqt5q-Grnx-uIMR9-qGoUcMgFmjrlEltkbrmBqtA
