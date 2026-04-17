@@ -22,13 +22,13 @@
         "once": false,
         "onceDelay": 0.1,
         "topic": "",
-        "payload": "Hello Word",
+        "payload": "Hello Word!",
         "payloadType": "str",
-        "x": 300,
+        "x": 230,
         "y": 100,
         "wires": [
             [
-                "fc8de60467f1f0a6"
+                "4348ba56671af613"
             ]
         ]
     },
@@ -45,8 +45,28 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 520,
-        "y": 160,
+        "x": 660,
+        "y": 260,
         "wires": []
+    },
+    {
+        "id": "4348ba56671af613",
+        "type": "function",
+        "z": "a6ad3bf5f5a36ad9",
+        "name": "function 1",
+        "func": "var dateNow = new Date();\nvar timeAsString = dateNow.toLocaleTimeString();\n\nmsg.payload = msg.payload +\n            ' A hora é ' +\n            timeAsString + '.';\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 180,
+        "wires": [
+            [
+                "fc8de60467f1f0a6"
+            ]
+        ]
     }
 ]
