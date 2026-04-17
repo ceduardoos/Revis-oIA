@@ -1,0 +1,52 @@
+[
+    {
+        "id": "a6ad3bf5f5a36ad9",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f65ee2beff75d3d5",
+        "type": "inject",
+        "z": "a6ad3bf5f5a36ad9",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Hello Word",
+        "payloadType": "str",
+        "x": 300,
+        "y": 100,
+        "wires": [
+            [
+                "fc8de60467f1f0a6"
+            ]
+        ]
+    },
+    {
+        "id": "fc8de60467f1f0a6",
+        "type": "debug",
+        "z": "a6ad3bf5f5a36ad9",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 160,
+        "wires": []
+    }
+]
